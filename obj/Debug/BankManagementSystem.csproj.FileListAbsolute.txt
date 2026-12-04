@@ -1,0 +1,162 @@
+F:\Projects\BankManagementSystem\obj\Debug\BankManagementSystem.csproj.AssemblyReference.cache
+F:\Projects\BankManagementSystem\obj\Debug\BankManagementSystem.Properties.Resources.resources
+F:\Projects\BankManagementSystem\obj\Debug\BankManagementSystem.csproj.GenerateResource.cache
+F:\Projects\BankManagementSystem\obj\Debug\BankManagementSystem.csproj.CoreCompileInputs.cache
+F:\Projects\BankManagementSystem\bin\Debug\BankManagementSystem.exe.config
+F:\Projects\BankManagementSystem\bin\Debug\BankManagementSystem.exe
+F:\Projects\BankManagementSystem\bin\Debug\BankManagementSystem.pdb
+F:\Projects\BankManagementSystem\bin\Debug\BusinessLayer1.dll
+F:\Projects\BankManagementSystem\bin\Debug\DataAccessLayer1.dll
+F:\Projects\BankManagementSystem\bin\Debug\BusinessLayer1.pdb
+F:\Projects\BankManagementSystem\bin\Debug\DataAccessLayer1.pdb
+F:\Projects\BankManagementSystem\obj\Debug\BankMana.A2EB63A9.Up2Date
+F:\Projects\BankManagementSystem\obj\Debug\BankManagementSystem.exe
+F:\Projects\BankManagementSystem\obj\Debug\BankManagementSystem.pdb
+F:\Projects\BankManagementSystem\obj\Debug\BankManagementSystem.frmMainScreen.resources
+F:\Projects\BankManagementSystem\obj\Debug\BankManagementSystem.frmClientsScreen.resources
+F:\Projects\BankManagementSystem\obj\Debug\BankManagementSystem.frmEmployeesScreen.resources
+F:\Projects\BankManagementSystem\obj\Debug\BankManagementSystem.frmLoginScreen.resources
+F:\Projects\BankManagementSystem\obj\Debug\BankManagementSystem.frmCurrenciesExchangeScreen.resources
+F:\Projects\BankManagementSystem\obj\Debug\BankManagementSystem.frmShowClientProfile.resources
+F:\Projects\BankManagementSystem\obj\Debug\BankManagementSystem.frmShowEmployeeProfile.resources
+F:\Projects\BankManagementSystem\obj\Debug\BankManagementSystem.frmAddNewClient.resources
+F:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.csproj.AssemblyReference.cache
+F:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.frmLoginScreen.resources
+F:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.frmMainScreen.resources
+F:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.frmShowClientProfile.resources
+F:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.frmShowEmployeeProfile.resources
+F:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.Properties.Resources.resources
+F:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.csproj.GenerateResource.cache
+F:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.csproj.CoreCompileInputs.cache
+F:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.exe
+F:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.pdb
+F:\Projects\BankManagementSystem - Copy\bin\Debug\BankManagementSystem.exe.config
+F:\Projects\BankManagementSystem - Copy\bin\Debug\BankManagementSystem.exe
+F:\Projects\BankManagementSystem - Copy\bin\Debug\BankManagementSystem.pdb
+F:\Projects\BankManagementSystem - Copy\bin\Debug\BusinessLayer1.dll
+F:\Projects\BankManagementSystem - Copy\bin\Debug\DataAccessLayer1.dll
+F:\Projects\BankManagementSystem - Copy\bin\Debug\BusinessLayer1.pdb
+F:\Projects\BankManagementSystem - Copy\bin\Debug\DataAccessLayer1.pdb
+F:\Projects\BankManagementSystem - Copy\obj\Debug\BankMana.A2EB63A9.Up2Date
+F:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.exe.config
+F:\Projects\BankManagementSystem - Copy\bin\Debug\CircularProgressBar.dll
+F:\Projects\BankManagementSystem - Copy\bin\Debug\WinFormAnimation.dll
+F:\Projects\BankManagementSystem - Copy\bin\Debug\CircularProgressBar.xml
+E:\Courses\Projects\BankManagementSystem - Copy\bin\Debug\BankManagementSystem.exe.config
+E:\Courses\Projects\BankManagementSystem - Copy\bin\Debug\BankManagementSystem.exe
+E:\Courses\Projects\BankManagementSystem - Copy\bin\Debug\BankManagementSystem.pdb
+E:\Courses\Projects\BankManagementSystem - Copy\bin\Debug\BusinessLayer1.dll
+E:\Courses\Projects\BankManagementSystem - Copy\bin\Debug\CircularProgressBar.dll
+E:\Courses\Projects\BankManagementSystem - Copy\bin\Debug\WinFormAnimation.dll
+E:\Courses\Projects\BankManagementSystem - Copy\bin\Debug\DataAccessLayer1.dll
+E:\Courses\Projects\BankManagementSystem - Copy\bin\Debug\BusinessLayer1.pdb
+E:\Courses\Projects\BankManagementSystem - Copy\bin\Debug\CircularProgressBar.xml
+E:\Courses\Projects\BankManagementSystem - Copy\bin\Debug\DataAccessLayer1.pdb
+E:\Courses\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.csproj.AssemblyReference.cache
+E:\Courses\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.frmLoginScreen.resources
+E:\Courses\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.frmMainScreen.resources
+E:\Courses\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.frmShowClientProfile.resources
+E:\Courses\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.frmShowEmployeeProfile.resources
+E:\Courses\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.Properties.Resources.resources
+E:\Courses\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.csproj.GenerateResource.cache
+E:\Courses\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.csproj.CoreCompileInputs.cache
+E:\Courses\Projects\BankManagementSystem - Copy\obj\Debug\BankMana.A2EB63A9.Up2Date
+E:\Courses\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.exe
+E:\Courses\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.pdb
+E:\Courses\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.CustomMessageBoxForm.resources
+E:\Courses\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.ClientsScreen.resources
+E:\Courses\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.AddNewClient.resources
+E:\Courses\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.DeleteClient.resources
+E:\Courses\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.UpdateClient.resources
+E:\Courses\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.FindClient.resources
+E:\Courses\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.DeleteUser.resources
+E:\Courses\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.AddNewUser.resources
+E:\Courses\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.UpdateUser.resources
+E:\Courses\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.FindUser.resources
+E:\Courses\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.Deposit.resources
+E:\Courses\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.Withdraw.resources
+E:\Courses\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.TotalBalances.resources
+E:\Courses\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.Transfers.resources
+E:\Courses\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.TransferLogsList.resources
+E:\Courses\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.UsersList.resources
+E:\Courses\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.LoginRegisters.resources
+E:\Courses\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.ListCurrencies.resources
+E:\Courses\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.FindCurrency.resources
+E:\Courses\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.UpdateCurrencyRate.resources
+E:\Courses\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.CurrencyCalculator.resources
+E:\Courses\Projects\BankManagementSystem - Copy\bin\Debug\Guna.UI2.dll
+E:\Courses\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.exe.config
+E:\Courses\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.ctrlShowClientProfile.resources
+F:\Projects\BankManagementSystem - Copy\bin\Debug\Guna.UI2.dll
+F:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.ctrPersonCard.resources
+F:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.CurrencyCalculator.resources
+F:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.CustomMessageBoxForm.resources
+F:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.DeleteClient.resources
+F:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.ClientsScreen.resources
+F:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.AddNewClient.resources
+F:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.FindClient.resources
+F:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.FindCurrency.resources
+F:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.Form2.resources
+F:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.ListCurrencies.resources
+F:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.UpdateCurrencyRate.resources
+F:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.UsersList.resources
+F:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.AddNewUser.resources
+F:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.DeleteUser.resources
+F:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.UpdateUser.resources
+F:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.FindUser.resources
+F:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.Deposit.resources
+F:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.Withdraw.resources
+F:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.TotalBalances.resources
+F:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.Transfers.resources
+F:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.TransferLogsList.resources
+F:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.LoginRegisters.resources
+F:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.UpdateClient.resources
+F:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.ctrPersonCardWithFilter.resources
+F:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.ctrTest.resources
+L:\Projects\BankManagementSystem - Copy\bin\Debug\BankManagementSystem.exe.config
+L:\Projects\BankManagementSystem - Copy\bin\Debug\BankManagementSystem.exe
+L:\Projects\BankManagementSystem - Copy\bin\Debug\BankManagementSystem.pdb
+L:\Projects\BankManagementSystem - Copy\bin\Debug\BusinessLayer1.dll
+L:\Projects\BankManagementSystem - Copy\bin\Debug\CircularProgressBar.dll
+L:\Projects\BankManagementSystem - Copy\bin\Debug\Guna.UI2.dll
+L:\Projects\BankManagementSystem - Copy\bin\Debug\WinFormAnimation.dll
+L:\Projects\BankManagementSystem - Copy\bin\Debug\DataAccessLayer1.dll
+L:\Projects\BankManagementSystem - Copy\bin\Debug\BusinessLayer1.pdb
+L:\Projects\BankManagementSystem - Copy\bin\Debug\CircularProgressBar.xml
+L:\Projects\BankManagementSystem - Copy\bin\Debug\DataAccessLayer1.pdb
+L:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.csproj.AssemblyReference.cache
+L:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.ctrPersonCard.resources
+L:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.ctrPersonCardWithFilter.resources
+L:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.ctrTest.resources
+L:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.CurrencyCalculator.resources
+L:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.CustomMessageBoxForm.resources
+L:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.DeleteClient.resources
+L:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.ClientsScreen.resources
+L:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.AddNewClient.resources
+L:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.FindClient.resources
+L:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.FindCurrency.resources
+L:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.Form2.resources
+L:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.ListCurrencies.resources
+L:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.Properties.Resources.resources
+L:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.UpdateCurrencyRate.resources
+L:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.UsersList.resources
+L:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.AddNewUser.resources
+L:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.DeleteUser.resources
+L:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.UpdateUser.resources
+L:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.FindUser.resources
+L:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.Deposit.resources
+L:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.Withdraw.resources
+L:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.TotalBalances.resources
+L:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.Transfers.resources
+L:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.TransferLogsList.resources
+L:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.LoginRegisters.resources
+L:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.frmLoginScreen.resources
+L:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.frmMainScreen.resources
+L:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.frmShowClientProfile.resources
+L:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.frmShowEmployeeProfile.resources
+L:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.UpdateClient.resources
+L:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.csproj.GenerateResource.cache
+L:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.csproj.CoreCompileInputs.cache
+L:\Projects\BankManagementSystem - Copy\obj\Debug\BankMana.A2EB63A9.Up2Date
+L:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.exe
+L:\Projects\BankManagementSystem - Copy\obj\Debug\BankManagementSystem.pdb

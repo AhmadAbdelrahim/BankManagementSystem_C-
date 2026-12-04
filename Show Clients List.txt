@@ -1,0 +1,19 @@
+Show Clients List
+Add New Client
+Delete Client
+Update Client
+Find Client
+Transactions
+	Deposit
+	Withdraw
+	Total Balances
+	Transfer
+	Transfer Logs List
+Manage Employees
+	Show Users List
+	Add New User
+	Delete User
+	Update User
+	Find User
+Login Registers
+Logout

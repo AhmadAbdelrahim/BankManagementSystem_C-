@@ -1,0 +1,561 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{FAB349C4-5C54-47E3-965B-96F230FA1B25}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>BankManagementSystem</RootNamespace>
+    <AssemblyName>BankManagementSystem</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CircularProgressBar, Version=2.8.0.16, Culture=neutral, PublicKeyToken=310fd07b25df79b3, processorArchitecture=MSIL">
+      <HintPath>packages\CircularProgressBar.2.8.0.16\lib\net40\CircularProgressBar.dll</HintPath>
+    </Reference>
+    <Reference Include="Guna.UI2, Version=2.0.4.7, Culture=neutral, PublicKeyToken=8b9d14aa5142e261, processorArchitecture=MSIL">
+      <HintPath>packages\Guna.UI2.WinForms.2.0.4.7\lib\net48\Guna.UI2.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="WinFormAnimation, Version=1.6.0.4, Culture=neutral, PublicKeyToken=310fd07b25df79b3, processorArchitecture=MSIL">
+      <HintPath>packages\WinFormAnimation.1.6.0.4\lib\net40\WinFormAnimation.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ctrPersonCard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ctrPersonCard.Designer.cs">
+      <DependentUpon>ctrPersonCard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ctrPersonCardWithFilter.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ctrPersonCardWithFilter.Designer.cs">
+      <DependentUpon>ctrPersonCardWithFilter.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ctrTest.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ctrTest.Designer.cs">
+      <DependentUpon>ctrTest.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CurrencyCalculator.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CurrencyCalculator.Designer.cs">
+      <DependentUpon>CurrencyCalculator.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CustomMessageBoxForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CustomMessageBoxForm.Designer.cs">
+      <DependentUpon>CustomMessageBoxForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ClientsScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ClientsScreen.Designer.cs">
+      <DependentUpon>ClientsScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AddNewClient.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AddNewClient.Designer.cs">
+      <DependentUpon>AddNewClient.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DeleteClient.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DeleteClient.Designer.cs">
+      <DependentUpon>DeleteClient.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FindCurrency.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FindCurrency.Designer.cs">
+      <DependentUpon>FindCurrency.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form2.Designer.cs">
+      <DependentUpon>Form2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ListCurrencies.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ListCurrencies.Designer.cs">
+      <DependentUpon>ListCurrencies.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="UpdateCurrencyRate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UpdateCurrencyRate.Designer.cs">
+      <DependentUpon>UpdateCurrencyRate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UsersList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UsersList.Designer.cs">
+      <DependentUpon>UsersList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AddNewUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AddNewUser.Designer.cs">
+      <DependentUpon>AddNewUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DeleteUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DeleteUser.Designer.cs">
+      <DependentUpon>DeleteUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UpdateUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UpdateUser.Designer.cs">
+      <DependentUpon>UpdateUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FindUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FindUser.Designer.cs">
+      <DependentUpon>FindUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Deposit.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Deposit.Designer.cs">
+      <DependentUpon>Deposit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Withdraw.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Withdraw.Designer.cs">
+      <DependentUpon>Withdraw.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TotalBalances.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TotalBalances.Designer.cs">
+      <DependentUpon>TotalBalances.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Transfers.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transfers.Designer.cs">
+      <DependentUpon>Transfers.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TransferLogsList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TransferLogsList.Designer.cs">
+      <DependentUpon>TransferLogsList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UpdateClient.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UpdateClient.Designer.cs">
+      <DependentUpon>UpdateClient.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FindClient.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FindClient.Designer.cs">
+      <DependentUpon>FindClient.cs</DependentUpon>
+    </Compile>
+    <Compile Include="LoginRegisters.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LoginRegisters.Designer.cs">
+      <DependentUpon>LoginRegisters.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmMainScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMainScreen.Designer.cs">
+      <DependentUpon>frmMainScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmLoginScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmLoginScreen.Designer.cs">
+      <DependentUpon>frmLoginScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmShowClientProfile.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmShowClientProfile.Designer.cs">
+      <DependentUpon>frmShowClientProfile.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmShowEmployeeProfile.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmShowEmployeeProfile.Designer.cs">
+      <DependentUpon>frmShowEmployeeProfile.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PresentationLayer.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="ctrPersonCard.resx">
+      <DependentUpon>ctrPersonCard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ctrPersonCardWithFilter.resx">
+      <DependentUpon>ctrPersonCardWithFilter.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ctrTest.resx">
+      <DependentUpon>ctrTest.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CurrencyCalculator.resx">
+      <DependentUpon>CurrencyCalculator.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomMessageBoxForm.resx">
+      <DependentUpon>CustomMessageBoxForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DeleteClient.resx">
+      <DependentUpon>DeleteClient.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ClientsScreen.resx">
+      <DependentUpon>ClientsScreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AddNewClient.resx">
+      <DependentUpon>AddNewClient.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FindClient.resx">
+      <DependentUpon>FindClient.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FindCurrency.resx">
+      <DependentUpon>FindCurrency.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form2.resx">
+      <DependentUpon>Form2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ListCurrencies.resx">
+      <DependentUpon>ListCurrencies.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UpdateCurrencyRate.resx">
+      <DependentUpon>UpdateCurrencyRate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UsersList.resx">
+      <DependentUpon>UsersList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AddNewUser.resx">
+      <DependentUpon>AddNewUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DeleteUser.resx">
+      <DependentUpon>DeleteUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UpdateUser.resx">
+      <DependentUpon>UpdateUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FindUser.resx">
+      <DependentUpon>FindUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Deposit.resx">
+      <DependentUpon>Deposit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Withdraw.resx">
+      <DependentUpon>Withdraw.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TotalBalances.resx">
+      <DependentUpon>TotalBalances.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transfers.resx">
+      <DependentUpon>Transfers.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TransferLogsList.resx">
+      <DependentUpon>TransferLogsList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LoginRegisters.resx">
+      <DependentUpon>LoginRegisters.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmLoginScreen.resx">
+      <DependentUpon>frmLoginScreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMainScreen.resx">
+      <DependentUpon>frmMainScreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmShowClientProfile.resx">
+      <DependentUpon>frmShowClientProfile.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmShowEmployeeProfile.resx">
+      <DependentUpon>frmShowEmployeeProfile.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UpdateClient.resx">
+      <DependentUpon>UpdateClient.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="BusinessLayer1\BusinessLayer1.csproj">
+      <Project>{0a6197a2-2dd3-4561-9454-0ee53c0aeb52}</Project>
+      <Name>BusinessLayer1</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Icons\card.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Icons\employe-card.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Icons\user %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Icons\forgot-password %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Icons\forgot-password.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Icons\lock.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Icons\padlock.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Icons\password.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Icons\reset-password.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Icons\hide.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Icons\view.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\ManageClients72.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\home72.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\Deposit64.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\Withdraw64.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\UserGroup64.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\UserAdd64-1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\UserDelete64-1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\UserEdit64-1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\UserFind64-1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\ManageUsers72.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\Transaction72.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\Balance64.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\Transfer64.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\TransferLogsList64.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\ClientAdd48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\ClientDelete48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\ClientEdit48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\ClientFind48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\ClientsList48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\Deposit32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\Withdraw32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\Balance32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\Transfer32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\TransferLogsList32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\Transaction64.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\Transaction48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\UserGroup48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\UserAdd48-1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\UserDelete48-1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\UserEdit48-1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\UserFind48-1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\CurrencyCalculator48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\Currencies72.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\ListCurrencies48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\FindCurrency48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\UpdateRate48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\Currencies64.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\Currencies48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\Home64.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\Customers72.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\Users72.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\Clients72.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\Registration72.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\Logout72.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\Loginuser24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\Password24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\hide.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\view.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\UnknownMan24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\UnknownMan72.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\account24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\pincode24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\nickname32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\email24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\phone24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\balancee24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\person30.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Photos\login_32.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

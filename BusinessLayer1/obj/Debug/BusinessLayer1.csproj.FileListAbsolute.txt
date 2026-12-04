@@ -1,0 +1,39 @@
+F:\Projects\BankManagementSystem\BusinessLayer1\obj\Debug\BusinessLayer1.csproj.AssemblyReference.cache
+F:\Projects\BankManagementSystem\BusinessLayer1\obj\Debug\BusinessLayer1.csproj.CoreCompileInputs.cache
+F:\Projects\BankManagementSystem\BusinessLayer1\bin\Debug\BusinessLayer1.dll
+F:\Projects\BankManagementSystem\BusinessLayer1\bin\Debug\BusinessLayer1.pdb
+F:\Projects\BankManagementSystem\BusinessLayer1\bin\Debug\DataAccessLayer1.dll
+F:\Projects\BankManagementSystem\BusinessLayer1\bin\Debug\DataAccessLayer1.pdb
+F:\Projects\BankManagementSystem\BusinessLayer1\obj\Debug\Business.72A82929.Up2Date
+F:\Projects\BankManagementSystem\BusinessLayer1\obj\Debug\BusinessLayer1.dll
+F:\Projects\BankManagementSystem\BusinessLayer1\obj\Debug\BusinessLayer1.pdb
+F:\Projects\BankManagementSystem - Copy\BusinessLayer1\bin\Debug\BusinessLayer1.dll
+F:\Projects\BankManagementSystem - Copy\BusinessLayer1\bin\Debug\BusinessLayer1.pdb
+F:\Projects\BankManagementSystem - Copy\BusinessLayer1\bin\Debug\DataAccessLayer1.dll
+F:\Projects\BankManagementSystem - Copy\BusinessLayer1\bin\Debug\DataAccessLayer1.pdb
+F:\Projects\BankManagementSystem - Copy\BusinessLayer1\obj\Debug\BusinessLayer1.csproj.AssemblyReference.cache
+F:\Projects\BankManagementSystem - Copy\BusinessLayer1\obj\Debug\BusinessLayer1.csproj.CoreCompileInputs.cache
+F:\Projects\BankManagementSystem - Copy\BusinessLayer1\obj\Debug\Business.72A82929.Up2Date
+F:\Projects\BankManagementSystem - Copy\BusinessLayer1\obj\Debug\BusinessLayer1.dll
+F:\Projects\BankManagementSystem - Copy\BusinessLayer1\obj\Debug\BusinessLayer1.pdb
+E:\Courses\Projects\BankManagementSystem - Copy\BusinessLayer1\obj\Debug\BusinessLayer1.csproj.AssemblyReference.cache
+E:\Courses\Projects\BankManagementSystem - Copy\BusinessLayer1\obj\Debug\BusinessLayer1.csproj.CoreCompileInputs.cache
+E:\Courses\Projects\BankManagementSystem - Copy\BusinessLayer1\obj\Debug\BusinessLayer1.dll
+E:\Courses\Projects\BankManagementSystem - Copy\BusinessLayer1\obj\Debug\BusinessLayer1.pdb
+E:\Courses\Projects\BankManagementSystem - Copy\BusinessLayer1\bin\Debug\BusinessLayer1.dll
+E:\Courses\Projects\BankManagementSystem - Copy\BusinessLayer1\bin\Debug\BusinessLayer1.pdb
+E:\Courses\Projects\BankManagementSystem - Copy\BusinessLayer1\bin\Debug\DataAccessLayer1.dll
+E:\Courses\Projects\BankManagementSystem - Copy\BusinessLayer1\bin\Debug\DataAccessLayer1.pdb
+E:\Courses\Projects\BankManagementSystem - Copy\BusinessLayer1\obj\Debug\Business.72A82929.Up2Date
+E:\Courses\Projects\BankManagementSystem - Copy\BusinessLayer1\bin\Debug\Guna.UI2.dll
+F:\Projects\BankManagementSystem - Copy\BusinessLayer1\bin\Debug\Guna.UI2.dll
+L:\Projects\BankManagementSystem - Copy\BusinessLayer1\bin\Debug\BusinessLayer1.dll
+L:\Projects\BankManagementSystem - Copy\BusinessLayer1\bin\Debug\BusinessLayer1.pdb
+L:\Projects\BankManagementSystem - Copy\BusinessLayer1\bin\Debug\DataAccessLayer1.dll
+L:\Projects\BankManagementSystem - Copy\BusinessLayer1\bin\Debug\Guna.UI2.dll
+L:\Projects\BankManagementSystem - Copy\BusinessLayer1\bin\Debug\DataAccessLayer1.pdb
+L:\Projects\BankManagementSystem - Copy\BusinessLayer1\obj\Debug\BusinessLayer1.csproj.AssemblyReference.cache
+L:\Projects\BankManagementSystem - Copy\BusinessLayer1\obj\Debug\BusinessLayer1.csproj.CoreCompileInputs.cache
+L:\Projects\BankManagementSystem - Copy\BusinessLayer1\obj\Debug\Business.72A82929.Up2Date
+L:\Projects\BankManagementSystem - Copy\BusinessLayer1\obj\Debug\BusinessLayer1.dll
+L:\Projects\BankManagementSystem - Copy\BusinessLayer1\obj\Debug\BusinessLayer1.pdb

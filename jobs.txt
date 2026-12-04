@@ -1,0 +1,15 @@
+1,Branch Manager,1
+2,Assistant Branch Manager,1
+3,Head of Teller Services,2
+4,Teller Supervisor,2
+5,Senior Teller,2
+6,Teller,2
+7,Loan Officer,3
+8,Customer Service Officer,4
+9,HR Manager,5
+10,HR Assistant,5
+11,IT Manager,6
+12,Systems Administrator,6
+13,IT Support Technician,6
+14,Accounts Manager,7
+15,Account Officer,7

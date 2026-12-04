@@ -1,0 +1,7 @@
+1,Branch Management
+2,Teller Services
+3,Loan Department
+4,Customer Service Department
+5,Human Resources Department
+6,IT Department
+7,Accounts Department
